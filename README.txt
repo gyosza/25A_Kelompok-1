@@ -24,9 +24,10 @@ STRUKTUR FOLDER (MVC)
   assets/        style.css dan gambar
   database.sql   struktur tabel + data contoh
 
-RELASI TABEL
-  karyawan  1 --- N  pelanggan          (memverifikasi)
-  karyawan  1 --- N  transaksi          (menangani)
-  pelanggan 1 --- N  transaksi          (memesan)
-  transaksi 1 --- N  detail_transaksi   (berisi)
-  layanan   1 --- N  detail_transaksi   (dipakai di)
+RELASI ANTARTABEL
+
+- karyawan   1 --- N  pelanggan         (memverifikasi)
+- karyawan   1 --- N  transaksi         (menangani)
+- pelanggan  1 --- N  transaksi         (memiliki)
+- transaksi  1 --- N  detail_transaksi  (memiliki)
+- layanan    1 --- N  detail_transaksi  (digunakan)
